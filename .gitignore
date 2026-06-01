@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# NEVER commit pet data or model weights (moat → openpaw-ai)
+data/
+*.csv
+*.parquet
+*.pt
+*.onnx
+*.h5
+
+# Secrets
+.env
